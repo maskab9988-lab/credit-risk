@@ -1,0 +1,14 @@
+A,B,mean_diff,t,p
+Expert-MYCIN,Expert-Vote,0.0098,0.7,0.4855
+Expert-MYCIN,Expert-MaxRule,0.0089,0.76,0.4525
+Expert-MYCIN,Expert-MYCIN (no missing rules),0.0268,3.66,0.0006
+Expert-MYCIN,Expert-MYCIN (no interactions),0.0054,0.63,0.5333
+Expert-MYCIN (tuned thr.),Expert-MYCIN,-0.0041,-0.53,0.5995
+Fuzzy RBS (tuned thr.),Fuzzy RBS,-0.0001,-0.01,0.9927
+Seq. covering (induced),Expert-MYCIN (tuned thr.),-0.1071,-3.54,0.0009
+Seq. covering (induced),Decision tree (d=4),-0.0562,-1.84,0.0718
+Random forest,Seq. covering (induced),0.0908,2.88,0.0059
+Random forest,Expert-MYCIN (tuned thr.),-0.0163,-0.75,0.4564
+Random forest,Logistic regression,-0.0046,-0.23,0.8206
+Logistic regression,Expert-MYCIN (tuned thr.),-0.0117,-0.6,0.5508
+Fuzzy RBS (tuned thr.),Expert-MYCIN (tuned thr.),-0.0308,-1.65,0.1056

@@ -1,0 +1,40 @@
+|--- Checking account_none <= 0.50
+|   |--- Duration <= 17.00
+|   |   |--- Housing_free <= 0.50
+|   |   |   |--- Credit amount <= 1285.00
+|   |   |   |   |--- class: 1
+|   |   |   |--- Credit amount >  1285.00
+|   |   |   |   |--- class: 0
+|   |   |--- Housing_free >  0.50
+|   |   |   |--- Purpose_car <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Purpose_car >  0.50
+|   |   |   |   |--- class: 1
+|   |--- Duration >  17.00
+|   |   |--- Saving accounts_little <= 0.50
+|   |   |   |--- Housing_own <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Housing_own >  0.50
+|   |   |   |   |--- class: 0
+|   |   |--- Saving accounts_little >  0.50
+|   |   |   |--- Duration <= 43.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Duration >  43.50
+|   |   |   |   |--- class: 1
+|--- Checking account_none >  0.50
+|   |--- Credit amount <= 3615.00
+|   |   |--- Age <= 22.50
+|   |   |   |--- class: 1
+|   |   |--- Age >  22.50
+|   |   |   |--- Purpose_radio/TV <= 0.50
+|   |   |   |   |--- class: 0
+|   |   |   |--- Purpose_radio/TV >  0.50
+|   |   |   |   |--- class: 0
+|   |--- Credit amount >  3615.00
+|   |   |--- Age <= 51.50
+|   |   |   |--- Age <= 31.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- Age >  31.50
+|   |   |   |   |--- class: 0
+|   |   |--- Age >  51.50
+|   |   |   |--- class: 1

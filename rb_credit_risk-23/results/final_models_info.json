@@ -1,0 +1,9 @@
+{
+  "expert_threshold": -0.15,
+  "fuzzy_threshold": 0.30696254644040555,
+  "test_pred_bad_rate": {
+    "expert": 0.5428571428571428,
+    "fuzzy": 0.5321428571428571,
+    "induced": 0.34285714285714286
+  }
+}

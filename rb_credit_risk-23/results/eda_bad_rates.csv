@@ -1,0 +1,38 @@
+feature,value,n,bad_rate
+Checking account,little,377,0.703
+Checking account,moderate,316,0.579
+Checking account,none,359,0.231
+Checking account,rich,68,0.426
+Saving accounts,little,716,0.57
+Saving accounts,moderate,101,0.495
+Saving accounts,none,189,0.349
+Saving accounts,quite rich,60,0.25
+Saving accounts,rich,54,0.389
+Housing,free,132,0.659
+Housing,own,762,0.437
+Housing,rent,226,0.619
+Purpose,business,112,0.518
+Purpose,car,387,0.517
+Purpose,domestic appliances,16,0.562
+Purpose,education,74,0.622
+Purpose,furniture/equipment,205,0.532
+Purpose,radio/TV,285,0.396
+Purpose,repairs,26,0.577
+Purpose,vacation/others,15,0.667
+Job,job0,20,0.4
+Job,job1,238,0.479
+Job,job2,686,0.504
+Job,job3,176,0.523
+Duration,"(0, 12]",356,0.351
+Duration,"(12, 24]",478,0.513
+Duration,"(24, 36]",172,0.622
+Duration,"(36, 100]",114,0.728
+Credit amount,"(0.0, 1500.0]",344,0.48
+Credit amount,"(1500.0, 3000.0]",316,0.411
+Credit amount,"(3000.0, 5000.0]",236,0.521
+Credit amount,"(5000.0, 7500.0]",121,0.57
+Credit amount,"(7500.0, 1000000.0]",103,0.709
+Age,"(0, 25]",256,0.66
+Age,"(25, 35]",410,0.488
+Age,"(35, 45]",252,0.405
+Age,"(45, 100]",202,0.441
